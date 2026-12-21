@@ -257,7 +257,7 @@ export default function InvoiceWorkspace() {
           onClick={() => setActiveTab('editor')}
           className="text-[15px] sm:text-[17px] font-bold tracking-tight text-[#0F4C5C] whitespace-nowrap shrink-0 cursor-pointer"
         >
-          LedgerBill
+          INVMake
         </button>
 
         <nav

@@ -1,9 +1,9 @@
 import type { CompanyProfile, InvoiceItem, InvoiceRecord } from './types';
 import { getFinancialYearLabel, getNextInvoiceNumber } from './invoice-math';
 
-const PROFILE_KEY = 'ledgerbill_company_profile_v1';
-const INVOICES_KEY = 'ledgerbill_saved_invoices_v1';
-const DRAFT_KEY = 'ledgerbill_active_draft_v1';
+const PROFILE_KEY = 'invmake_company_profile_v1';
+const INVOICES_KEY = 'invmake_saved_invoices_v1';
+const DRAFT_KEY = 'invmake_active_draft_v1';
 
 export function getTodayISO(): string {
   const now = new Date();

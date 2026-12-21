@@ -1,5 +1,5 @@
 {
-  "name": "LedgerBill — GST Tax Invoice Maker",
+  "name": "INVMake — GST Tax Invoice Maker",
   "description": "Create, finalize, save, and print Indian GST Tax Invoices with automatic CGST/SGST calculations, rounding, and amount in words.",
   "requestFramePermissions": [],
   "majorCapabilities": []

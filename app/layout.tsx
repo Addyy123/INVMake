@@ -17,18 +17,18 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'LedgerBill — GST Tax Invoice Maker',
+  title: 'INVMake — GST Tax Invoice Maker',
   description:
     'Create, finalize, save, and print Indian GST Tax Invoices with automatic CGST/SGST calculations, rounding, and amount in words.',
   openGraph: {
-    title: 'LedgerBill — GST Tax Invoice Maker',
+    title: 'INVMake — GST Tax Invoice Maker',
     description:
       'Create, finalize, save, and print Indian GST Tax Invoices with automatic CGST/SGST calculations, rounding, and amount in words.',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LedgerBill — GST Tax Invoice Maker',
+    title: 'INVMake — GST Tax Invoice Maker',
     description:
       'Create, finalize, save, and print Indian GST Tax Invoices with automatic CGST/SGST calculations, rounding, and amount in words.',
   },
